@@ -21,7 +21,7 @@ Repository ini berisi kumpulan tugas akhir mata kuliah Aplikasi Komputer menggun
 | 7 | Penggunaan EMT untuk Geometri | [Buka PDF](./TugasAplikom7Kridhosari25030630108/TugasAplikom7Kridhosari25030630108.pdf) |
 | 8 | Penggunaan EMT untuk Statistika | [Buka PDF](./TugasAplikom8Kridhosari25030630108/TugasAplikom8Kridhosari25030630108.pdf) |
 
-Folder tugas memuat berkas yang terkait, termasuk notebook EMT dan dokumen PDF hasil pengerjaan.
+Folder tugas memuat dokumen PDF hasil pengerjaan.
 
 ## Isi Repositori
 
