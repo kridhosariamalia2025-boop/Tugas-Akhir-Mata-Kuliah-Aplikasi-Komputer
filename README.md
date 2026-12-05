@@ -17,9 +17,9 @@ Repository ini berisi kumpulan tugas akhir mata kuliah Aplikasi Komputer menggun
 | 3 | Penggunaan EMT untuk Aljabar | [Buka folder tugas](./TugasAplikom3Kridhosari25030630108/) |
 | 4 | Penggunaan EMT untuk Plot 2D | [Buka folder tugas](./TugasAplikom4Kridhosari25030630108/) |
 | 5 | Penggunaan EMT untuk Plot 3D | [Buka folder tugas](./TugasAplikom5Kridhosari25030630108/) |
-| 6 | Menggunakan EMT untuk Kalkulus | [Buka folder tugas](./TugasAplikom6Kridhosari25030630108/) |
-| 7 | Menggunakan EMT untuk Geometri | [Buka folder tugas](./TugasAplikom7Kridhosari25030630108/) |
-| 8 | Menggunakan EMT untuk Statistika | [Buka folder tugas](./TugasAplikom8Kridhosari25030630108/) |
+| 6 | Penggunaan EMT untuk Kalkulus | [Buka folder tugas](./TugasAplikom6Kridhosari25030630108/) |
+| 7 | Penggunaan EMT untuk Geometri | [Buka folder tugas](./TugasAplikom7Kridhosari25030630108/) |
+| 8 | Penggunaan EMT untuk Statistika | [Buka folder tugas](./TugasAplikom8Kridhosari25030630108/) |
 
 Folder tugas memuat berkas yang terkait, termasuk notebook EMT dan dokumen PDF hasil pengerjaan.
 
