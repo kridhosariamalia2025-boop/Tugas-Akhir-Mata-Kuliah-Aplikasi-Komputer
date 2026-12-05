@@ -8,6 +8,7 @@ Repository ini berisi kumpulan tugas akhir mata kuliah Aplikasi Komputer menggun
 | Nama | Kridhosari Amalia Pomala |
 | NIM | 25030630108 |
 | Program Studi | Matematika |
+|Kelas| F |
 
 ## Daftar Tugas dan PDF
 
